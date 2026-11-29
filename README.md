@@ -30,6 +30,15 @@
 
 # Caméra XiongMai pour Home Assistant (intégration)
 
+[![Release](https://img.shields.io/github/v/release/Marlboro62/xiongmai-camera-integration)](https://github.com/Marlboro62/xiongmai-camera-integration/releases)
+[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/docs/faq/custom_repositories)
+[![Marketplace Custom](https://img.shields.io/badge/Marketplace-Custom-orange.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/xiongmai-camera-integration)](LICENSE)
+[![Home Assistant 2025.1+](https://img.shields.io/badge/Home%20Assistant-2025.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/xiongmai-camera-integration/validate.yml?branch=main&label=CI)](https://github.com/Marlboro62/xiongmai-camera-integration/actions/workflows/validate.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/xiongmai-camera-integration)](https://github.com/Marlboro62/xiongmai-camera-integration/commits/main)
+
 [![Ouvrir dans la Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Marlboro62&repository=xiongmai-camera-integration&category=integration)
 
 **Intégration Home Assistant pour les caméras IP XiongMai / XMEye / NetSurveillance**, reliée directement à la caméra par son propre protocole (DVRIP, port 34567) : **sans cloud, sans MQTT, sans ActiveX**.
