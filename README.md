@@ -87,4 +87,4 @@ Ouvrez une [issue GitHub](https://github.com/Marlboro62/xiongmai-camera-integrat
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Marlboro62. Projet indépendant, sans lien avec Hangzhou Xiongmai Technology. XiongMai, XMEye et NetSurveillance sont des marques de leurs propriétaires.
+[AGPL-3.0](LICENSE) © 2026 Marlboro62. Projet indépendant, sans lien avec Hangzhou Xiongmai Technology. XiongMai, XMEye et NetSurveillance sont des marques de leurs propriétaires.
